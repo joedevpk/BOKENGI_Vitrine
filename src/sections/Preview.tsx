@@ -14,7 +14,7 @@ const SCREENS: Screen[] = [
   { id: 'dashboard', label: 'Tableau de bord', icon: LayoutDashboard, caption: 'Vue d’ensemble des présences et mouvements du jour.', art: 'stats' },
   { id: 'personnes', label: 'Gestion des personnes', icon: Users, caption: 'Fiches des personnes enregistrées, groupes et autorisations.', art: 'table' },
   { id: 'scanner', label: 'Scanner QR', icon: QrCode, caption: 'Vérification d’un badge à un point d’accès.', art: 'badge' },
-  { id: 'visiteurs', label: 'Gestion des visiteurs', icon: UserCheck, caption: 'Visiteurs attendus, badges temporaires et départs.', art: 'table' },
+  { id: 'visiteurs', label: 'Gestion des visiteurs', icon: UserCheck, caption: 'Arrivées, personne visitée, motif et départs.', art: 'table' },
   { id: 'camera', label: 'Surveillance caméra', icon: Camera, caption: 'Consultation des flux des caméras du site.', art: 'camera' },
   { id: 'historique', label: 'Historique', icon: History, caption: 'Journal chronologique des entrées et sorties.', art: 'table' },
   { id: 'rapports', label: 'Rapports', icon: BarChart3, caption: 'Statistiques de fréquentation et exports pour la direction.', art: 'stats' },

@@ -32,12 +32,12 @@ const SECTORS = [
   {
     icon: Home,
     title: 'Résidences',
-    text: 'Suivi des résidents, des invités et du personnel de service, en temps réel.',
+    text: "Visiteurs et personnel, avec un mode Maison : sirène sur l’ordinateur quand une personne est détectée.",
   },
   {
     icon: Hotel,
     title: 'Hôtels',
-    text: 'Accueil structuré des clients et des prestataires, avec badges temporaires maîtrisés.',
+    text: 'Accueil structuré des clients et des prestataires, avec un registre des arrivées et des départs.',
   },
   {
     icon: Factory,

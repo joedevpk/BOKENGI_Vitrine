@@ -12,7 +12,7 @@ const FEATURES = [
   {
     icon: QrCode,
     title: 'Badges QR',
-    text: 'Générez un badge QR unique par personne, imprimable et vérifiable aux points d’accès en une seconde.',
+    text: "Un badge QR imprimable par personne, révocable et renouvelable, avec expiration possible.",
   },
   {
     icon: DoorOpen,
@@ -22,7 +22,7 @@ const FEATURES = [
   {
     icon: UserCheck,
     title: 'Gestion des visiteurs',
-    text: 'Pré-enregistrez les visiteurs attendus, délivrez des badges temporaires et suivez leur départ.',
+    text: "Enregistrez l’arrivée, la personne visitée, le motif et l’autorisation, puis le départ.",
   },
   {
     icon: Camera,
@@ -32,7 +32,7 @@ const FEATURES = [
   {
     icon: ScanFace,
     title: 'Détection intelligente',
-    text: 'La vision par ordinateur aide à détecter la présence et les comportements inhabituels aux points d’accès.',
+    text: "La caméra détecte la présence d’une personne et signale le passage « à vérifier ». Elle ne reconnaît pas les visages et peut se tromper.",
   },
   {
     icon: History,
@@ -52,7 +52,7 @@ const FEATURES = [
   {
     icon: BellRing,
     title: 'Notifications',
-    text: 'Les responsables sont informés des événements importants : visiteur reçu, alerte d’accès, anomalie.',
+    text: "Les responsables d’une personne peuvent être prévenus de ses entrées et sorties par e-mail, SMS ou WhatsApp, après configuration d’un compte d’envoi.",
   },
 ];
 

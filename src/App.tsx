@@ -1,3 +1,4 @@
+import { UpdateNotice } from './components/UpdateNotice';
 import { Releases } from './sections/Releases';
 import { Creator } from './sections/Creator';
 import { useEffect, useState } from 'react';
@@ -60,6 +61,7 @@ export default function App() {
       </main>
       <Footer />
       <BackToTop />
+      <UpdateNotice />
     </div>
   );
 }

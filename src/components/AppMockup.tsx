@@ -21,14 +21,14 @@ const TABS = [
     label: 'Badges QR',
     icon: QrCode,
     headline: 'Un badge QR unique par personne',
-    points: ['Génération instantanée', 'Scan aux points d’accès', 'Badge visiteur temporaire'],
+    points: ['Génération et impression', 'Scan aux points d’accès', 'Badge révocable'],
   },
   {
     id: 'visiteurs',
     label: 'Visiteurs',
     icon: Users,
     headline: 'Visiteurs attendus et suivis',
-    points: ['Pré-enregistrement', 'Badge temporaire', 'Notification à l’hôte'],
+    points: ['Arrivée et motif', 'Heure de départ', 'Personne visitée'],
   },
   {
     id: 'camera',

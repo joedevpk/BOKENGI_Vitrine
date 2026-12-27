@@ -15,7 +15,7 @@ const STEPS = [
   {
     icon: ScanLine,
     title: 'Scanner les badges aux points d’accès',
-    text: 'Aux portes, portails et postes de contrôle, le badge est scanné en moins d’une seconde, même depuis une webcam.',
+    text: "Au portail ou à l’entrée, le badge est lu avec une webcam ou un lecteur USB.",
   },
   {
     icon: LogIn,
@@ -30,7 +30,7 @@ const STEPS = [
   {
     icon: BellRing,
     title: 'Informer les responsables',
-    text: 'Les notifications partent automatiquement aux bonnes personnes : arrivée d’un visiteur, alerte, anomalie d’accès.',
+    text: "Un message est envoyé aux responsables de la personne, si un compte d’envoi est configuré et Internet disponible.",
   },
 ];
 

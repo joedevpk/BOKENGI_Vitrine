@@ -27,7 +27,7 @@ const REASONS = [
   {
     icon: TrendingUp,
     title: 'Architecture évolutive',
-    text: 'De quelques points d’accès à plusieurs bâtiments, le logiciel évolue avec votre établissement.',
+    text: "Plusieurs points d’accès et zones sur une même installation.",
   },
   {
     icon: Settings2,

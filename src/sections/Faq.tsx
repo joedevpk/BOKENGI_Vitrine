@@ -21,19 +21,22 @@ const FAQS = [
   },
   {
     q: 'Peut-on utiliser des caméras IP ?',
-    a: 'Oui. BOKENGI peut afficher et superviser des caméras IP de votre site directement dans son interface, ce qui permet de relier les événements d’accès à la surveillance vidéo.',
+    a: "Oui, les caméras RTSP et les webcams. BOKENGI affiche jusqu’à 4 flux en direct et détecte la présence d’une personne. La compatibilité se vérifie avec votre matériel.",
   },
   {
     q: 'Peut-on gérer plusieurs bâtiments ?',
-    a: 'Oui. Vous pouvez définir plusieurs points d’accès et plusieurs bâtiments, chacun avec ses règles, ses responsables et ses historiques, tout en gardant une vue d’ensemble centrale.',
+    a: "Une installation gère plusieurs points d’accès et zones. La synchronisation entre plusieurs sites ou ordinateurs distants n’existe pas encore.",
   },
+  { q: "BOKENGI reconnaît-il les visages ?", a: "Non. Les personnes sont identifiées par leur badge QR. La caméra signale seulement une présence." },
+  { q: "BOKENGI ouvre-t-il les portes ou gère-t-il des horaires ?", a: "Non. Il affiche « autorisé » ou « refusé » et l’agent agit. Les horaires d’accès ne sont pas encore gérés." },
+  { q: "Comment mettre à jour le logiciel ?", a: "Téléchargez la nouvelle version dans « Mises à jour » et installez-la par-dessus l’ancienne, après une sauvegarde. La mise à jour n’est pas automatique." },
   {
     q: 'Comment obtenir une démonstration ?',
     a: 'Remplissez le formulaire de la section « Démonstration » ou écrivez-nous directement sur WhatsApp. Un membre de l’équipe vous contacte pour organiser une présentation adaptée à votre établissement.',
   },
   {
     q: 'Comment installer le logiciel ?',
-    a: 'L’installation est réalisée avec l’accompagnement de l’équipe JOE DEV CODES : nous déployons BOKENGI sur l’infrastructure locale de votre établissement, configurons vos points d’accès et formons vos agents à la prise en main.',
+    a: "BOKENGI s’installe sur un PC Windows avec un fichier d’installation, puis s’active avec une licence propre à cet ordinateur. JOE DEV CODES vous accompagne.",
   },
 ];
 
