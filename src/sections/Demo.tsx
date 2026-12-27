@@ -168,7 +168,7 @@ export function Demo() {
                         maxLength={150}
                         autoComplete="organization"
                         className="field-input"
-                        placeholder="Ex. Université de Kinshasa"
+                        placeholder="Ex. HEC exISC de Kinshasa"
                         value={values.organization}
                         onChange={(e) => update('organization', e.target.value)}
                       />
