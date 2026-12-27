@@ -154,7 +154,7 @@ export function Demo() {
                         maxLength={120}
                         autoComplete="name"
                         className="field-input"
-                        placeholder="Ex. Jean Kabasele"
+                        placeholder="Ex. Joel Piako"
                         value={values.full_name}
                         onChange={(e) => update('full_name', e.target.value)}
                       />
